@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>hahaahaa</title>
+<meta name="claude:search" content="123456">
+<style>
+  :root { box-sizing: border-box; color-scheme: dark;
+    padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  html, body { height: 100%; margin: 0; background: #000; }
+  body { display: grid; place-items: center; font-family: system-ui, sans-serif; }
+  a { color: #ff69b4; font-size: 1.4rem; }
+  svg { width: min(44vw, 44vh); fill: #ff4fa3; overflow: visible; }
+  path { transform-origin: 50px 45px; }
+  .tim { animation: dap 1s ease-in-out infinite; filter: drop-shadow(0 0 8px #ff4fa3); }
+  .song { fill: none; stroke: #ff69b4; stroke-width: 2px; vector-effect: non-scaling-stroke; animation: lan 3s linear infinite; }
+  .song:nth-of-type(2) { animation-delay: -1s; }
+  .song:nth-of-type(3) { animation-delay: -2s; }
+  @keyframes lan { from { transform: scale(1); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
+  #tim, #tim:target ~ #mo { display: none; }
+  #tim:target { display: block; }
+  @keyframes dap {
+    0%, 100% { transform: scale(1); }
+    40% { transform: scale(1.18); }
+  }
+</style>
+</head>
+<body>
+  <div id="tim">
+    <svg viewBox="0 0 100 90" role="img" aria-label="ối dồi ôi">
+      <path class="song" d="M50 88C20 66 2 49 2 28C2 13 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 25 11 25 26c0 21-18 38-48 60z"/>
+      <path class="song" d="M50 88C20 66 2 49 2 28C2 13 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 25 11 25 26c0 21-18 38-48 60z"/>
+      <path class="song" d="M50 88C20 66 2 49 2 28C2 13 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 25 11 25 26c0 21-18 38-48 60z"/>
+      <path class="tim" d="M50 88C20 66 2 49 2 28C2 13 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 25 11 25 26c0 21-18 38-48 60z"/>
+    </svg>
+  </div>
+  <a id="mo" href="#tim">Mở </a>
+</body>
+</html>
